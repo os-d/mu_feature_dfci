@@ -192,6 +192,8 @@ Table of DFCI Test case collections:
 | DFCI_CertChainingTest | Verifies that a ZeroTouch enroll actually prompts for authorization to Enroll when the enroll package is not signed by the proper key.|
 | DFCI_RefreshServer | Verifies the Refresh Server is operational before attempting the Refresh from Network EFI menu option in place of DFCI_InTuneUnenroll. |
 
+`DFCI_CertChainingTest` runs [DfciVerify.py](./Support/Python/DfciVerify.py), which requires OpenSSL 3 or newer on `PATH`.
+
 * Testcases to validate the System Under Test:
 
 | Test Case Collection | Description of Test Case |
